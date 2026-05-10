@@ -1,0 +1,46 @@
+# ── Python ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.env
+.venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python egg / dist
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── React / Node ─────────────────────────────────────
+my-app/node_modules/
+my-app/build/
+my-app/.env
+my-app/.env.local
+my-app/.env.development.local
+my-app/.env.test.local
+my-app/.env.production.local
+my-app/npm-debug.log*
+my-app/yarn-debug.log*
+my-app/yarn-error.log*
+
+# ── OS ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
